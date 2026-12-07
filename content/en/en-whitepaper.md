@@ -26,7 +26,7 @@ The encryption algorithm for files and metadata uses `AES/CBC/PKCS5Padding` with
 
 The Ciphering Data is a randomly generated password created using Java’s official `javax.crypto.KeyGenerator` class. It serves to decouple file encryption from a user’s password. This randomly generated password is created during registration and stored on disk, plus for the case of data loss, encrypted and stored on a Crow Backup Server and with all friends.
 
-The encryption algorithm for Ciphering Data is the same as for files, but obviously uses a different key. The Ciphering Data key is a `PBKDF2WithHmacSHA512` hash based on the user’s password and a salt consisting of the `SHA-256` hash of the user’s email address.
+The encryption algorithm for Ciphering Data is the same as for files, but obviously uses a different key. The Ciphering Data key is a `PBKDF2WithHmacSHA512` hash with 200,000 iterations based on the user’s password and a salt consisting of the `SHA-256` hash of the user’s email address.
 
 #### Synthetic Initialization Vector (SIV) {#_synthetic_initialization_vector_siv}
 
@@ -51,7 +51,7 @@ File content blocks are not covered by this MAC. Instead, each block is content-
 
 ### Message Signature {#_message_signature}
 
-Messages are signed to ensure they genuinely come from friends (especially important for backup deletion messages). By default, signatures use `SHA3-512withDSA` with 3072 bits. In addition, the quantum-safe signature scheme `ML-DSA-65` (FIPS 204) is implemented. Every signature and every Public Key carries the identifier of the scheme used, so several schemes can coexist. A signature using a scheme unknown to the client is treated as invalid; the Public Key is stored nevertheless so that verification becomes possible after an update. Once all clients can verify `ML-DSA-65`, it becomes the default for new key pairs. The Private Key is stored encrypted along with the Ciphering Data. The Public Key is transmitted to all friends and the server so they can validate the messages.
+Messages are signed to ensure they genuinely come from friends (especially important for backup deletion messages). By default, signatures use `SHA3-512withDSA` with 3072 bits. In addition, the quantum-safe signature scheme `ML-DSA-87` (FIPS 204) is implemented. Every signature and every Public Key carries the identifier of the scheme used, so several schemes can coexist. A signature using a scheme unknown to the client is treated as invalid; the Public Key is stored nevertheless so that verification becomes possible after an update. Once all clients can verify `ML-DSA-87`, it becomes the default for new key pairs. The Private Key is stored encrypted along with the Ciphering Data. The Public Key is transmitted to all friends and the server so they can validate the messages.
 
 ## Client-Server Login {#_client_server_login}
 

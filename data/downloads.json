@@ -1,28 +1,28 @@
 {
-  "version": "1.130",
+  "version": "1.131",
   "installer": {
-    "linux": "https://downloads.crowbackup.ch/v1/crow-backup_1.130_amd64.deb",
-    "mac": "https://downloads.crowbackup.ch/v1/Crow Backup-1.130.dmg",
-    "macAarch64": "https://downloads.crowbackup.ch/v1/Crow Backup-1.130-aarch64.dmg",
-    "windows": "https://downloads.crowbackup.ch/v1/Crow Backup-1.130.exe"
+    "linux": "https://downloads.crowbackup.ch/v1/crow-backup_1.131_amd64.deb",
+    "mac": "https://downloads.crowbackup.ch/v1/Crow Backup-1.131.dmg",
+    "macAarch64": "https://downloads.crowbackup.ch/v1/Crow Backup-1.131-aarch64.dmg",
+    "windows": "https://downloads.crowbackup.ch/v1/Crow Backup-1.131.exe"
   },
   "updater": {
-    "linux": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-linux-installer-data.tar.xz",
-    "mac": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-mac-installer-data.tar.xz",
-    "macAarch64": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-mac-aarch64-installer-data.tar.xz",
-    "windows": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-windows-installer-data.tar.xz"
+    "linux": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-linux-installer-data.tar.xz",
+    "mac": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-mac-installer-data.tar.xz",
+    "macAarch64": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-mac-aarch64-installer-data.tar.xz",
+    "windows": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-windows-installer-data.tar.xz"
   },
   "updaterSignatures": {
-    "linux": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-linux-installer-data.sig",
-    "mac": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-mac-installer-data.sig",
-    "macAarch64": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-mac-aarch64-installer-data.sig",
-    "windows": "https://downloads.crowbackup.ch/v1/CrowBackup-1.130-windows-installer-data.sig"
+    "linux": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-linux-installer-data.sig",
+    "mac": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-mac-installer-data.sig",
+    "macAarch64": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-mac-aarch64-installer-data.sig",
+    "windows": "https://downloads.crowbackup.ch/v1/CrowBackup-1.131-windows-installer-data.sig"
   },
   "updaterDigests": {
-    "linux": "ca90b6d889a85bc4a0fbbf0be0a2c0da4e4f4d87950316f42149c48fa4cb2618faaab1f9f1f7673a378dadd321b061a1c9d5d1003b06c174fa26d820ebb02a55",
-    "mac": "aaae208f6d2a7e538d1a054106c8d44bf93d759609bc72404a347eae35261fb4869fd478d665ad9053f39fa7406990db9c7decf75976773a5bb7d69db1557221",
-    "macAarch64": "8adf83c2920c80b711131a6305e60644b33bc5ecce5ef550f8a4451506cda2f8a173037e44382e685b1b39e92c073ccd4680e641999b4dc8fc6e3d1fbae7f71e",
-    "windows": "2df864471ee050f92d337d6fa00cb1500663adc6a93d21e2a3b2a686bffc8806edb533cdd20e1e249d33b483b549d6e1c51bfe6f937b6acd7e708d2aed1f3fce"
+    "linux": "0d4da1cc03d8ebba58b0e45b5cb49704c4800ac67cf126b79df1d0b0809e8a3996aaf49157038866a93ce8463e2011b968d5ac57a30228414ceab6a94696338e",
+    "mac": "41df7085ce96d616b785a5592d36e66eb2664f73e1831b506ed30837711e5ae9d36bf0c22d2dd8a6c106fff09d002b4f77bbad52693c9bd6224426f42543e723",
+    "macAarch64": "96a525643fdeca86a4a28ad5c29ca0726494febb0560fc39bbe852694c630de9b051d106ae961364b797c56b2cebd51e03cdbb86154cec730fc4c76e49377914",
+    "windows": "55c7572112ea90c0801b28492a8f2ff5176f02a9f938e7bbb1f366a4439244c145d756b5b8b512e28c1b6531efd74bb317e1819bd9453e8ec053fa60980b0062"
   },
   "manifestSignature": "https://downloads.crowbackup.ch/v1/current-version.json.ml-dsa"
 }

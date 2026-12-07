@@ -26,7 +26,7 @@ Als Verschlüsselungs-Algorithmus für die Dateien und Metadaten wird `AES/CBC/P
 
 Die Ciphering Data ist ein durch die offizielle Java-Klasse `javax.crypto.KeyGenerator` zufällig erstelltes Passwort. Sie ist dazu da, die Verschlüsselung der Dateien vom Passwort einer Benutzer\*in zu entkoppeln. Dieses zufällig erstellte Passwort wird bei der Registrierung generiert und danach auf der Festplatte gespeichert sowie für den Fall eines Datenverlusts auch auf einem Crow Backup Server sowie bei allen Freund\*innen verschlüsselt gespeichert.
 
-Der Verschlüsselungs-Algorithmus der Ciphering Data ist der gleiche wie jener der Dateien, hier wird jedoch offensichtlich ein anderer Schlüssel verwendet. Der Schlüssel für die Ciphering Data ist ein `PBKDF2WithHmacSHA512`\-Hash basierend auf dem Passwort der Benutzer\*in sowie einem Salt bestehend aus dem `SHA-256`\-Hash der E-Mail-Adresse der Benutzer\*in.
+Der Verschlüsselungs-Algorithmus der Ciphering Data ist der gleiche wie jener der Dateien, hier wird jedoch offensichtlich ein anderer Schlüssel verwendet. Der Schlüssel für die Ciphering Data ist ein `PBKDF2WithHmacSHA512`\-Hash mit 200'000 Iterationen basierend auf dem Passwort der Benutzer\*in sowie einem Salt bestehend aus dem `SHA-256`\-Hash der E-Mail-Adresse der Benutzer\*in.
 
 #### Synthetischer Initialisierungsvektor (SIV) {#_synthetischer_initialisierungsvektor_siv}
 
@@ -51,7 +51,7 @@ Die Datei-Inhaltsblöcke werden nicht von diesem MAC abgedeckt. Stattdessen wird
 
 ### Nachrichten Signatur {#_nachrichten_signatur}
 
-Um sichergehen zu können, dass Nachrichten wirklich von der Freund\*in kommen (z.B. bei Nachrichten zum Löschen von Backups sehr relevant), werden die Nachrichten signiert. Die Signatur geschieht standardmässig mit `SHA3-512withDSA` mit 3072 Bits. Zusätzlich ist mit `ML-DSA-65` (FIPS 204) ein quantensicheres Signaturverfahren implementiert. Jede Signatur und jeder Public Key trägt die Kennung des verwendeten Verfahrens, sodass mehrere Verfahren nebeneinander bestehen können. Eine Signatur mit einem dem Client unbekannten Verfahren gilt als ungültig; der Public Key wird dennoch gespeichert, damit die Überprüfung nach einem Update möglich ist. Sobald alle Clients `ML-DSA-65` überprüfen können, wird es zum Standard für neue Schlüsselpaare. Der Private Key wird zusammen mit der Ciphering Data verschlüsselt gespeichert. Der Public Key wird zur Überprüfung der Signatur an alle Freund\*innen übertragen, sowie auch zum Server.
+Um sichergehen zu können, dass Nachrichten wirklich von der Freund\*in kommen (z.B. bei Nachrichten zum Löschen von Backups sehr relevant), werden die Nachrichten signiert. Die Signatur geschieht standardmässig mit `SHA3-512withDSA` mit 3072 Bits. Zusätzlich ist mit `ML-DSA-87` (FIPS 204) ein quantensicheres Signaturverfahren implementiert. Jede Signatur und jeder Public Key trägt die Kennung des verwendeten Verfahrens, sodass mehrere Verfahren nebeneinander bestehen können. Eine Signatur mit einem dem Client unbekannten Verfahren gilt als ungültig; der Public Key wird dennoch gespeichert, damit die Überprüfung nach einem Update möglich ist. Sobald alle Clients `ML-DSA-87` überprüfen können, wird es zum Standard für neue Schlüsselpaare. Der Private Key wird zusammen mit der Ciphering Data verschlüsselt gespeichert. Der Public Key wird zur Überprüfung der Signatur an alle Freund\*innen übertragen, sowie auch zum Server.
 
 ## Client-Server-Anmeldung {#_client_server_anmeldung}
 

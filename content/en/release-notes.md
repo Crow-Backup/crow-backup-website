@@ -14,6 +14,16 @@
   "description": "Update database migration for older files"
 }
 
+## Version 1.131 | New invites, backup UI, stronger security {#_version_1_131_new_invites_backup_ui_stronger_security}
+
+-   Shareable friend invite codes added
+
+-   Backup list refreshed automatically when friendships change
+
+-   The dashboard now shows how long backups are overdue
+
+-   Security updates include stronger key settings and documented iteration counts
+
 ## Version 1.130 | Security, messaging, and update enhancements for users {#_version_1_130_security_messaging_and_update_enhancements_for_users}
 
 -   Several smaller security improvements.
